@@ -1,0 +1,15 @@
+.response-box.unsafe {
+  border: 2px solid #ff4d4d;
+  background-color: #fff5f5;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+.warning-banner {
+  color: white;
+  background-color: #ff4d4d;
+  padding: 10px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 4px;
+}

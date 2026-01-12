@@ -1,0 +1,72 @@
+[
+  {
+    "id": "asana_01",
+    "title": "Adho Mukha Svanasana (Downward-Facing Dog)",
+    "content": "A foundational inversion where the body forms an inverted V-shape. Strengthens arms and legs while stretching the hamstrings and spine.",
+    "contraindications": ["Carpal tunnel syndrome", "Late-term pregnancy", "High blood pressure", "Eye or ear infections"],
+    "category": "Inversion"
+  },
+  {
+    "id": "asana_02",
+    "title": "Bhujangasana (Cobra Pose)",
+    "content": "A backbend that opens the chest and strengthens the spine. Lie prone and lift the chest using back muscles.",
+    "contraindications": ["Recent abdominal surgery", "Back injury", "Pregnancy", "Hernia"],
+    "category": "Backbend"
+  },
+  {
+    "id": "asana_03",
+    "title": "Sirsasana (Headstand)",
+    "content": "An advanced inversion where the body is balanced on the head and forearms. Increases circulation to the brain.",
+    "contraindications": ["Glaucoma", "Neck injury", "Heart conditions", "High blood pressure", "Menstruation"],
+    "category": "Advanced Inversion"
+  },
+  {
+    "id": "asana_04",
+    "title": "Balasana (Child’s Pose)",
+    "content": "A resting pose where the knees are wide and the forehead rests on the mat. Calms the mind and stretches the lower back.",
+    "contraindications": ["Knee injury", "Diarrhea"],
+    "category": "Restorative"
+  },
+  {
+    "id": "asana_05",
+    "title": "Trikonasana (Triangle Pose)",
+    "content": "A standing pose that stretches the legs, groins, and hips while opening the chest.",
+    "contraindications": ["Low blood pressure", "Migraine", "Neck problems (don't look upward)"],
+    "category": "Standing"
+  },
+  {
+    "id": "asana_06",
+    "title": "Paschimottanasana (Seated Forward Bend)",
+    "content": "A seated fold over extended legs. Calms the nervous system and stretches the hamstrings.",
+    "contraindications": ["Asthma", "Slipped disc", "Lower back injury"],
+    "category": "Forward Fold"
+  },
+  {
+    "id": "asana_07",
+    "title": "Sarvangasana (Shoulder Stand)",
+    "content": "The 'Queen of Poses.' An inversion where the body is supported on the shoulders and upper arms.",
+    "contraindications": ["Hyperthyroidism", "Detached retina", "Glaucoma", "Neck injury"],
+    "category": "Inversion"
+  },
+  {
+    "id": "asana_08",
+    "title": "Setu Bandha Sarvangasana (Bridge Pose)",
+    "content": "A backbend that stretches the chest and neck while strengthening the legs.",
+    "contraindications": ["Neck injury (avoid unless under supervision)", "Recent back surgery"],
+    "category": "Backbend"
+  },
+  {
+    "id": "asana_09",
+    "title": "Vrikshasana (Tree Pose)",
+    "content": "A balance pose where one foot is placed on the inner thigh of the opposite leg. Improves focus and stability.",
+    "contraindications": ["Vertigo", "Insomnia", "Headache"],
+    "category": "Balance"
+  },
+  {
+    "id": "asana_10",
+    "title": "Shavasana (Corpse Pose)",
+    "content": "The final relaxation pose. Total stillness of body and mind to integrate the benefits of practice.",
+    "contraindications": ["None", "Back pain (use a bolster under knees)"],
+    "category": "Restorative"
+  }
+]
